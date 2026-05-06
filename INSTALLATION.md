@@ -14,7 +14,7 @@ services:
       - "6333:6333"
       - "6334:6334"
     volumes:
-      - ./qdrant_data:/qdrant/storage
+      - /var/lib/qdrant:/qdrant/storage
 ```
 
 Run:
